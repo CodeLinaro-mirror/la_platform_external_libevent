@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://libevent.org/"
   }
-  url {
-    type: ARCHIVE
-    value: "https://github.com/libevent/libevent/releases/download/release-2.1.12-stable/libevent-2.1.12-stable.tar.gz"
+  identifier {
+    type: "Git"
+    value: "https://github.com/libevent/libevent.git"
+    version: "5df3037d10556bfcb675bc73e516978b75fc7bc7"
+    closest_version: "release-2.1.12-stable"
   }
-  version: "release-2.1.12-stable"
   license_type: RECIPROCAL
   last_upgrade_date {
     year: 2020
